@@ -112,9 +112,9 @@ The GUI and the CLI do not care which venv they run in.
   large and fragile to freeze.
 - No auto-update; the update channel is deleted, not disabled.
 - In-app model download exists as a module but is not wired into the GUI.
-- Upstream ships no `LICENSE` file; the fork's licence is MIT, stated here rather
-  than by a file that does not exist.
 
 ## Licence
 
-MIT, following upstream Ultimate Vocal Remover.
+MIT — see [LICENSE](LICENSE). It carries upstream's copyright notice plus this
+fork's, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists the bundled
+dependencies' own terms.

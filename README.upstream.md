@@ -272,13 +272,11 @@ If possible, click the "Settings Button" to the left of the "Start Processing" b
 ## License
 
 The **Ultimate Vocal Remover GUI** code is MIT-licensed, and this fork is offered under that
-same MIT licence. **There is no `LICENSE` file in this tree**: upstream deleted its own in
-`63a4cb6` ("Delete LICENSE", 2022-12-18), and the link this sentence carried pointed at a
-file that has not existed since, so it is removed rather than restated — adding the file
-means naming a copyright holder, which is the maintainer's decision, not this branch's.
-The licence statement of record for `fork/amd-rocm-pyside` is the "own licence" section of
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), which also lists the third-party terms;
-Qt via PySide6 is LGPL-3.0, so its dynamic-linking exception is the one to read first.
+same MIT licence. The text is in [LICENSE](LICENSE): it carries upstream's copyright
+notice — from the file upstream deleted in `63a4cb6` ("Delete LICENSE", 2022-12-18) — plus
+this fork's. Third-party terms are listed in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md); Qt via PySide6 is LGPL-3.0, so its
+dynamic-linking exception is the one to read first.
 
 - **Please Note:** For all third-party application developers who wish to use our models, please honor the MIT license by providing credit to UVR and its developers.
 

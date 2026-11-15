@@ -17,12 +17,10 @@ GUI-free CLI and a Fluent-Qt front end. Attribution for the models themselves is
 for in upstream's own terms — if you use a model published by a third party, honour that
 model's licence.
 
-One caveat a reader should not have to discover later: **this tree contains no `LICENSE`
-file.** Upstream removed it in commit `63a4cb6` ("Delete LICENSE", 2022-12-18). The fork's
-`README.md` says so plainly under §License — it no longer links to a file that is not there
-— and points back here, so the paragraph above is the licence statement of record for this
-branch. Writing the file is a maintainer's decision, because it means naming a copyright
-holder; this notice does not invent one.
+The licence text is in [LICENSE](LICENSE). It keeps upstream's notice from the file
+upstream deleted in `63a4cb6` ("Delete LICENSE", 2022-12-18) — the MIT terms still cover
+the code that was published under them — and adds this fork's copyright line. The
+third-party rows below are separate from that licence.
 
 ## UI layer
 
