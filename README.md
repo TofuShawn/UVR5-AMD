@@ -115,6 +115,7 @@ The GUI and the CLI do not care which venv they run in.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). It carries upstream's copyright notice plus this
-fork's, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) lists the bundled
-dependencies' own terms.
+MIT — see [LICENSE](LICENSE). It covers this fork's own code only. PySide6/Qt is
+LGPL-3.0, not MIT: the LGPL and GPL texts ship in `LICENSES/`, and
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) explains how the source-plus-pip
+distribution meets LGPLv3 §4 and lists every bundled dependency's terms.

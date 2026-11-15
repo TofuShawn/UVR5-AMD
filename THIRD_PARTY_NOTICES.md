@@ -59,17 +59,20 @@ from the native Windows wheel this fork installs, and is therefore never linked 
 
 **Qt / PySide6.** `PySide6-Essentials 6.9.3` and `shiboken6 6.9.3` (pulled in by
 Fluent-Qt, which hard-pins both) declare `LGPL-3.0-only OR GPL-2.0-only OR
-GPL-3.0-only` in their wheel metadata; the only licence *file* the wheels carry is
-`LicenseRef-Qt-Commercial.txt`, and the LGPL/GPL texts are Qt upstream's, at
-<https://www.qt.io/qt-licensing>. This app takes the LGPL route, and the reason it can is
-how it is distributed: it runs from source in a `pip`-created venv, with Qt's libraries as
-separate, replaceable DLLs (`PySide6/Qt6Core.dll`, `Qt6Gui.dll`, `Qt6Widgets.dll`) that
-the interpreter loads at run time. That is dynamic linking, not a static or single-binary
-work, so LGPLv3 §4's combined-works terms are met by construction: nothing needs
-re-linking to swap Qt out, and replacing the `PySide6`/`shiboken6` directories replaces
-the whole Qt runtime. No Qt corresponding source is mirrored in this repository; the
-source for the exact 6.9.3 build is The Qt Company's, and the fork's own source — the
-only part a recipient would need to relink — is this repository.
+GPL-3.0-only` in their wheel metadata, but the wheels carry only
+`LicenseRef-Qt-Commercial.txt` — no LGPL or GPL text. This repository therefore supplies
+both: `LICENSES/LGPL-3.0.txt` and `LICENSES/GPL-3.0.txt` (LGPL-3.0 is written as a
+supplement to GPL-3.0, so the pair is the complete licence). This app takes the LGPL
+route. It is distributed as source that runs in a `pip`-created venv, with Qt's libraries
+as separate, replaceable DLLs (`PySide6/Qt6Core.dll`, `Qt6Gui.dll`, `Qt6Widgets.dll`)
+loaded at run time; replacing the `PySide6`/`shiboken6` directories replaces the whole
+Qt runtime. That is LGPLv3 §4(c)(1)'s suitable shared library mechanism, and the notice
+here is §4(a); the texts in `LICENSES/` are §4(b). No Qt binary is vendored in this tree,
+nothing needs re-linking to swap Qt out, and no Qt corresponding source is mirrored here —
+the source for the exact 6.9.3 build is The Qt Company's. The fork's own source, the only
+part a recipient would need to relink, is this repository. A frozen single-file build
+would not be covered by this paragraph: it has to ship the Qt libraries and texts itself
+and keep them replaceable.
 
 ## Engine layer
 

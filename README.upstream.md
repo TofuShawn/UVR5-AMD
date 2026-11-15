@@ -275,8 +275,9 @@ The **Ultimate Vocal Remover GUI** code is MIT-licensed, and this fork is offere
 same MIT licence. The text is in [LICENSE](LICENSE): it carries upstream's copyright
 notice — from the file upstream deleted in `63a4cb6` ("Delete LICENSE", 2022-12-18) — plus
 this fork's. Third-party terms are listed in
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md); Qt via PySide6 is LGPL-3.0, so its
-dynamic-linking exception is the one to read first.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md); Qt via PySide6 is LGPL-3.0, not MIT, and
+its licence texts ship in `LICENSES/` — read §4 there before freezing the app into a
+single executable.
 
 - **Please Note:** For all third-party application developers who wish to use our models, please honor the MIT license by providing credit to UVR and its developers.
 
