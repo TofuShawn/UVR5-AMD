@@ -1,5 +1,8 @@
 # UVR5 AMD/ROCm — PySide6 GUI
 
+> [!WARNING]
+> **Abandoned:** This repository is no longer maintained. **UVR6** is out with official AMD support — please use UVR6 instead.
+
 A fork of Ultimate Vocal Remover 5 with a new Fluent-Qt (PySide6) front end and a
 Windows AMD GPU path. The separation engine is UVR5's: the same models and the same
 architectures (MDX-Net, VR, Demucs, RoFormer). The tkinter GUI in `UVR.py` is
